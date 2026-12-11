@@ -15,7 +15,7 @@ The content covers practical first aid scenarios across diverse settings—home,
 ## Key Features
 
 - **Evidence-Based Guidelines**: Aligned with the 2024 AHA/ARC First Aid Guidelines, 2025 ILCOR Consensus on Science with Treatment Recommendations, and 2025 European Resuscitation Council Guidelines
-- **Comprehensive Coverage**: 19 chapters spanning from basic principles to disaster response and wilderness first aid
+- **Comprehensive Coverage**: 12 main chapters, 3 appendices, and 4 back matter sections spanning basic principles through disaster response and wilderness first aid
 - **Indian Context**: Dedicated sections on Indian emergency numbers (112, 108), Good Samaritan protections, Big Four venomous snakes, and NDMA disaster guidelines
 - **Pedagogical Design**: Review questions with answer key, skill practice checklists, and 20 practical scenarios
 - **Visual Aids**: TikZ illustrations for CPR hand placement, AED pad positioning, infant choking, and recovery position
@@ -59,8 +59,10 @@ The content covers practical first aid scenarios across diverse settings—home,
 
 | Metric | Value |
 |--------|-------|
-| Total Chapters | 19 (12 main + 3 appendices) |
-| Total Lines | 4,046 |
+| Main Chapters | 12 |
+| Appendices | 3 |
+| Back Matter Sections | 4 (answer key, bibliography, glossary, index) |
+| LaTeX Source Lines | 4,136 |
 | PDF Pages | 150 |
 | Glossary Entries | 70 |
 | Bibliography Sources | 24 |
@@ -91,8 +93,7 @@ This manual follows current international and national guidelines:
 ### Build Commands
 
 ```bash
-# Navigate to project directory
-cd /Users/csv610/Projects/MyBooks/FirstAid
+# Run from the project root
 
 # Clean build (3 passes for cross-references)
 pdflatex -interaction=nonstopmode first_aid.tex
