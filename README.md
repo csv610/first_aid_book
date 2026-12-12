@@ -16,7 +16,7 @@ The content covers practical first aid scenarios across diverse settings—home,
 
 - **Evidence-Based Guidelines**: Aligned with the 2024 AHA/ARC First Aid Guidelines, 2025 ILCOR Consensus on Science with Treatment Recommendations, and 2025 European Resuscitation Council Guidelines
 - **Comprehensive Coverage**: 12 main chapters, 3 appendices, and 4 back matter sections spanning basic principles through disaster response and wilderness first aid
-- **Indian Context**: Dedicated sections on Indian emergency numbers (112, 108), Good Samaritan protections, Big Four venomous snakes, and NDMA disaster guidelines
+- **Indian Context**: Dedicated sections on India's nationwide emergency number (112), state-specific ambulance access, Good Samaritan protections, the Big Four venomous snakes, and NDMA disaster guidance
 - **Pedagogical Design**: Review questions with answer key, skill practice checklists, and 20 practical scenarios
 - **Visual Aids**: TikZ illustrations for CPR hand placement, AED pad positioning, infant choking, and recovery position
 - **Quick Reference**: Emergency action cards, first aid kit checklist, and fillable report forms
@@ -38,7 +38,7 @@ The content covers practical first aid scenarios across diverse settings—home,
 | 9 | Special Populations | Pediatric first aid, geriatric considerations, pregnancy emergencies, disabilities |
 | 10 | Disaster Response | Triage (START), earthquakes, fires, floods, cyclones, pandemic response |
 | 11 | Wilderness First Aid | Extended care, improvised splints, field wound care, evacuation decision-making |
-| 12 | Practice Scenarios | 20 realistic case studies with solutions and discussion questions |
+| 12 | Practice Scenarios | 29 realistic case studies with solutions and discussion questions |
 
 ### Appendices
 
@@ -51,7 +51,7 @@ The content covers practical first aid scenarios across diverse settings—home,
 ### Back Matter
 
 - **Answer Key**: Solutions to all review questions (chapters 1-11) and scenario analyses
-- **Bibliography**: 24 authoritative references from AHA, ILCOR, ERC, WHO, NDMA, ICMR, and AIIMS
+- **Bibliography**: 25 references from AHA, AAP, ILCOR, ERC, WHO, Indian government sources, and AIIMS
 - **Glossary**: 70+ medical and first aid terms with concise definitions
 - **Index**: 198+ indexed entries for quick reference
 
@@ -62,12 +62,12 @@ The content covers practical first aid scenarios across diverse settings—home,
 | Main Chapters | 12 |
 | Appendices | 3 |
 | Back Matter Sections | 4 (answer key, bibliography, glossary, index) |
-| LaTeX Source Lines | 4,136 |
-| PDF Pages | 150 |
+| LaTeX Source Lines | See the chapter and appendix files |
+| PDF Pages | Determined by the current build |
 | Glossary Entries | 70 |
-| Bibliography Sources | 24 |
+| Bibliography Sources | 25 |
 | Index Entries | 198+ |
-| Practice Scenarios | 20 |
+| Practice Scenarios | 29 |
 | Review Questions | 50+ |
 
 ## Guidelines & References
@@ -79,9 +79,8 @@ This manual follows current international and national guidelines:
 - **2025 ERC Guidelines** — European Resuscitation Council
 - **WHO First Aid Guidelines (2018)**
 - **NDMA Guidelines** — National Disaster Management Authority, India
-- **ICMR Protocols** — Indian Council of Medical Research
 - **AIIMS NPIC** — National Poisons Information Centre, New Delhi
-- **Supreme Court of India Good Samaritan Guidelines (2016)**
+- **Good Samaritan protections** — Supreme Court decision (2016) and MoRTH Rules (2020), for road-accident assistance
 
 ## Building the PDF
 
