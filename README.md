@@ -17,7 +17,7 @@ The content covers practical first aid scenarios across diverse settings—home,
 - **Evidence-Based Guidelines**: Aligned with the 2024 AHA/ARC First Aid Guidelines, 2025 ILCOR Consensus on Science with Treatment Recommendations, and 2025 European Resuscitation Council Guidelines
 - **Comprehensive Coverage**: 12 main chapters, 3 appendices, and 4 back matter sections spanning basic principles through disaster response and wilderness first aid
 - **Indian Context**: Dedicated sections on India's nationwide emergency number (112), state-specific ambulance access, Good Samaritan protections, the Big Four venomous snakes, and NDMA disaster guidance
-- **Pedagogical Design**: Review questions with answer key, skill practice checklists, and 20 practical scenarios
+- **Pedagogical Design**: Review questions with answer key, skill practice checklists, and 29 practical scenarios
 - **Visual Aids**: TikZ illustrations for CPR hand placement, AED pad positioning, infant choking, and recovery position
 - **Quick Reference**: Emergency action cards, first aid kit checklist, and fillable report forms
 
