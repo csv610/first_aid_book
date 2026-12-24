@@ -38,7 +38,7 @@ The content covers practical first aid scenarios across diverse settings—home,
 | 9 | Special Populations | Pediatric first aid, geriatric considerations, pregnancy emergencies, disabilities |
 | 10 | Disaster Response | Triage (START), earthquakes, fires, floods, cyclones, pandemic response |
 | 11 | Wilderness First Aid | Extended care, improvised splints, field wound care, evacuation decision-making |
-| 12 | Practice Scenarios | 29 realistic case studies with solutions and discussion questions |
+| 12 | Practice Scenarios | 29 realistic case studies with model responses and review questions |
 
 ### Appendices
 
